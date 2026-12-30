@@ -1,0 +1,45 @@
+0||
+1||
+2||
+9||
+5||
+17||
+3||
+32||
+0||
+0|a|
+1|a|a
+2|a|aa
+9|a|aaaaaaaaa
+5|a|aaaaa
+17|a|aaaaaaaaaaaaaaaaa
+3|a|aaa
+32|a|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+0|a|
+0|hello |
+1|hello |hello 
+2|hello |hello hello 
+9|hello |hello hello hello hello hello hello hello hello hello 
+5|hello |hello hello hello hello hello 
+17|hello |hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello 
+3|hello |hello hello hello 
+32|hello |hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello 
+0|hello |
+0|é|
+1|é|é
+2|é|éé
+9|é|ééééééééé
+5|é|ééééé
+17|é|ééééééééééééééééé
+3|é|ééé
+32|é|éééééééééééééééééééééééééééééééé
+0|é|
+0|🚀|
+1|🚀|🚀
+2|🚀|🚀🚀
+9|🚀|🚀🚀🚀🚀🚀🚀🚀🚀🚀
+5|🚀|🚀🚀🚀🚀🚀
+17|🚀|🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀
+3|🚀|🚀🚀🚀
+32|🚀|🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀
+0|🚀|
